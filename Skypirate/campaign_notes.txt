@@ -999,7 +999,7 @@ TODO:
 				-I ducked from cover to cover, loosing arrows at the beast, while others joined
 				 Forcas in the fray.
 				-Sadly, though, Forcas soon lay unmoving at the monster's feet, after a particular
-				 grevious swipe nearly severed his arm at the shoulder.
+				 grievous swipe nearly severed his arm at the shoulder.
 				-Someone out of my sight threw a dagger at the tiger's face and it staggered away
 				 from the melee, trying to pull the dagger from it's eye while I loosed another
 				 arrow at it and Isaias gave chase.
@@ -3898,7 +3898,7 @@ TODO:
 		-Sarge had a more aggressive response, incinerating that pillar too, with a fiery ray,
 		 before ducking into the alcove across from me.
 		-A four-armed skeletal creature then lept out from an alcove behind D'Roc, slashing away
-		 at his back, opening grevious wounds and causing him to collapse to the ground.
+		 at his back, opening grievous wounds and causing him to collapse to the ground.
 		-Maya and Jade then took shots at the three-headed commander. Maya's went wide, but Jade's
 		 bane-charged crossbow bolt blasted shards from it's boney body.
 		-D'Roc was remarkably still moving and, letting out a roar, he swung his great axe at his
@@ -9932,7 +9932,7 @@ TODO:
 			-As it emerged from the sleet, we let loose with various projectiles and spells, to
 			 varying effect.
 			-It, meanwhile, flew at the also flying, also draconic Sarge, snapping at the war mage
-			 and dealing grevious wounds with it's teeth.
+			 and dealing grievous wounds with it's teeth.
 			-It now being nearer, though, a different solution came to my mind: my mind! I proceeded
 			 to replace it's will with my own. . .
 			-I then forced the dragon to land and, mindful of providing a some plausibility to the
@@ -11383,7 +11383,7 @@ TODO:
         -Well, Jade poked at the mechanism for a bit.
             -She mentioned it was supposed to be opened with the sacrifices of "a weak soul".
             -That being a bit. . . ick, we asked Jade to keep poking at it, to see if she could
-             just jimmy the device some how.
+             just jimmy the device somehow.
             -She shrugged and kept at it. Eventually, wiggling some thin strip of the metal in the
              cracks in the floor, the bits of the floor began to descend, indeed forming a
              descending stairway. . . with a great deal of clanking and grinding.
@@ -11445,7 +11445,7 @@ TODO:
          three of us went to go find Jade and Lucien.
         -It turned out they were struggling with some kind of magic door. Through a combination of
          encouraging words to Jade and being able to read the Undercommon inscription on the door,
-         she was able to manipulate the doors magic enough to trigger it's opening.
+         I was able to help her manipulate the doors magic enough to trigger it's opening.
 
 
 7/13/26: Follower Session 1
@@ -11879,8 +11879,8 @@ TODO:
      they disappeared around the bend of the hallway.
         -The warforged mumbled something about "the records" as he did so.
         -Peggy and Wally looked at each other for a moment, unsure what to do now.
-        -From our position just inside the room of machinery, though, we saw a homunculus walk past,
-         heading in the direction that Agent W-the-jerkbag had gone.
+        -From the away team's position just inside the room of machinery, though, they saw a
+         homunculus walk past, heading in the direction that Agent W-the-jerkbag had gone.
         -Peggy _also_ noticed the homunculus had a ring of keys around its wrist.
         -Well, the elemental shrugged, drifted out into the hallway then flew purposefully down the
          hallway in the same direction as the tiny homunculus.
@@ -11908,12 +11908,12 @@ TODO:
                  nodding from Liara.
             -"Well, you'll at least have those planar anchors to help you get back to this exact
               spot," Agent Wanker added.
-    -Well, the followers went in search of supplies for The Abyss, then.
+    -The followers then went in search of supplies for The Abyss.
         -Wally wanted to procure cold iron arrows for dealing with demons, and idea which Peggy
          happily copied.
             -They procured them at a shop run by someone obsessed with preparing for "the magical
              apocalypse."
-        -From there, they followed Liara to the cities temple of Selûne, the moon goddess she
+        -From there, they followed Liara to the city's temple of Selûne, the moon goddess she
          apparently worshiped.
             -There, Liara negotiated for a deal: a boon for a boon for the moon.
             -In other words, the priestess there blessed Liara, conferring the ability to use once
@@ -11939,6 +11939,134 @@ TODO:
             -Liara and Wally seemed quite drunk, Peggy noted approvingly, and they quickly complied.
 
 
+11/2/26:
+    -Sometime around dawn, Paz showed up at the goblin airship.
+        -Apparently Maya has sent her familiar back to Sasserine on some kind of errand. . . but
+         that didn't preclude joining us in the "interesting" errand at the magical college.
+    -Returning to the college in the early (for Fred) hours of the morning, the group found the
+     swarming with scurrying scholars, and Quill waiting for us outside.
+        -He was clearly anxious for his missing friend, but Peggy took time to introduce him to
+         Quill and crack a few jokes.
+        -After some banter, though, we headed inside the building and up to the orrery.
+        -There, Quill had us all hold hands, himself included and began activate some of the
+         machinery.
+        -An arcane diagram on the floor began to glow as lights swirled around us. . . and, at the
+         last moment, a gray elf ran over and joined us on the diagram.
+    -It felt to Peggy like it had been turned inside out and scattered across the multiverse. . .
+     before coalescing back again, in a new place.
+        -Peggy and company found themselves in a strange, claustrophobic stone chamber covered in
+         arcane glyphs.
+        -This occasioned Quill to remark, "Good! We've reached The Nexus."
+        -Looking around, the group saw that, as well as the unknown elf, there were also two robed
+         and hooded figures wandering around, drawing things on the walls, and an earth elemental,
+         half embedded in one of the stone walls.
+            -Quill explained that the robed figures would ignore us unless we interfered with their
+             maintenance of The Nexus.
+            -The elf, berobed himself, introduced himself as Elduin.
+                -Apparently, he's a wizard of the college, tasked by a colleague to also investigate
+                 the disappearance of Voss and, hearing what we were hear to do, he rushed after us
+                 to follow.
+            -The earth elemental, to Peggy's "eyes", looked sad, almost plaintive, and afraid. . .
+             and of course dirty, like all of their kind.
+                -It seemed to want something from us, and began babbling in it's incomprehensible
+                 tongue.
+                -Wally tried to reassure it, making calming gestures and, still babbling, it went
+                 over to one of the doorways leading away from this chamber and opened it. . .
+                 revealing several more earth elementals surrounding some kind of strange creature.
+                -The creature was mirror-bright, had numerous holes passing through it's body, and
+                 lacked any real face.
+                -They weren't _fighting_, but the elementals seemed to have the thing cornered.
+                -The group briefly debated trying to figure out what was going on here, but Quill
+                 protested that his friend Voss's sanity was doubtlessly diminishing by the moment,
+                 so they choose to leave the sad earth elemental and follow him towards our goal.
+    -Quill led us all down another one of the side passages, to a small room with another
+     complicated diagram on the floor.
+        -He intoned some arcane syllables and soon the group was put through another gut-twisting
+         (well, for those that have guts) planar transition and the crew found ourselves in The
+         Abyss.
+        -Elduin joined us for the trip. . . but Quill did not, this apparently being the limits of
+         his love for his friend Voss.
+        -The Abyss was a swirling, ever shifting hellscape, where the very winds screamed in the
+         voices of tortured souls.
+            -Plus, it smelled bad. Like, _really_ bad.
+            -It seemed to hit Wally worst of all of the group, with him clutching his ears and
+             looking around, wild-eyed.
+        -Paz pointed out a nearby obelisk, around which reality occasionally seemed stable, but it
+         would then quickly return to swirling change.
+        -Liara chose this moment to whistle up her unicorn and climb atop the critter.
+        -Soon, she called out that she'd spotted some "friends" up on a nearby cliff. . . though
+         they looked awfully demon-y to Peggy.
+        -Nonetheless, Liara galloped of towards, them, jumping her unicorn up the impressive height
+         of the cliff. . . where the probably-demons immediately began to stab at her with spears.
+        -That quickly turned into a general melee. . . one which the demons were losing badly.
+        -There was a flash behind us, though, near where we ourselves appeared, and we were joined
+         by the creepy mirrored. . . thing, from The Nexus.
+        -That prompted Peggy to dive into some bush-like growths, keeping an eye on that thing in
+         case it tried anything shifty.
+        -Liara finished off the last of the demons. . . right as the mirror-thing ran at Wally.
+        -Hostile intend confirmed, Peggy and Wally both loosed arrows at it.
+        -It bowled into Elduin, though, knocking him down and grappling with him as it's body began
+         to grow spikes.
+        -Elduin, unable to escape it's grasp barked some arcane syllables, conjuring a glowing hand
+         that began messing with the obelisk nearby.
+            -In a flash, some kind of golem appeared near the obelisk.
+        -Liara then charged into the scrum, astride her unicorn, and shattered the mirror creature
+         in a single blow.
+        -Thankfully, the golem appeared to be under Elduin's control, so the immediate danger seemed
+         to be past.
+        -Wally asked Elduin if he was undead, to which Elduin replied, "No. I'm alive for the moment,
+         at least. Why?"
+            -Apparently Wally had some idea what that thing was, claiming these S. . . something
+             things hunt undead across the planes, making it rather unclear what it wanted with us.
+        -Investigating the golem a bit, Liara recognized some of the glyphs on it's body as similar
+         to the ones on Agent W's garments. . . suggesting some association with The Division, a
+         thing Elduin believed to be true from the glyphs he could read.
+    -The next step for the crew was to attempt to track the missing wizard, a thing thankfully well
+     within Wally's skills.
+    -The trail lead us past a seemingly bottomless ravine. . . where, across a rickety bridge, a
+     halfling seemed to be speaking with the demons surrounding her, accompanied by a bunch of
+     glowing blue orbs.
+        -Her distress was obvious and Paz and Peggy flew out over the ravine to see what they were
+         talking about.
+        -She appeared to be telling a bored-looking demon, the uniquely large and claw-y one of the
+         five, stories of her life. . . with a panicked expression on her face.
+            -We heard her tell it about the birth of her child. . . after which her expression
+             briefly slackened and some light seemed to go out of her eyes. She then continued on
+             with another story.
+        -The blue orbs, meanwhile, appeared to contain tiny people?
+        -Paz certainly seemed to feel her plight, and he rushed in muttering the words of some
+         spell. . . which put all but one of the smaller demons to sleep.
+        -Peggy shrugged and began loosing arrows at the still-awake demon while Liara charged in
+         on her unicorn, picking up the halfling and fleeing with her small form laying across the
+         unicorn's back.
+        -The shield golem also charged in and began busting heads as Wally and Peggy continued
+         shooting arrows at the demons.
+        -Soon most of the small demons were dead. . . but the big one was casting various spells,
+         one of which seemed to cause it to teleport over to where Liara was with the halfling,
+         where it began swiping at them with it's claws.
+        -Liara seemed deeply confused (perhaps the impact of one of the beast's spells?) and was
+         behaving erratically, but thankfully decided to flee with the halfling at great speed.
+        -Elduin sent his golem off to try and stop her while Peggy flew in to loose more arrows at
+         the big, claw-y demon.
+        -It tried to cast. . . something, the effect of which touched Peggy's mind, but Peggy shook
+         it off while Wally and Elduin joined the fray.
+        -It was unable to reach the hovering Peggy, so it began running in the direction of Liara,
+         who the golem was currently trying to hold in place a fair distance away.
+        -This went on for quite a while, with the demon casting spells while Peggy and Wally
+         peppered it with arrows.
+            -One spell may have affected Paz, who quit bothering with the combat in favor of
+             jabbering distractingly at Elduin. . . but that's not actually all that out of
+             character for him.
+        -The demon eventually made it to Liara. . . who also snapped out of her confusion to deal
+         the thing a grievous blow.
+        -That freed the golem to join the fray, and it began wailing on the demon.
+        -Between Liara and the golem, the demon was soon slain.
+        -With it's demise, the glowing orbs evaporated, freeing the various humanoids contained
+         within, among them Voss!
+        -That left us with a severe problem though: how to get _many_ more people back out of The
+         Abyss than we had planned.
+
+
 TODO:
     -Figure out paying for the 36k Gloves of Dexterity.
         -I owe 36k/2 (though some of that will be paid back to me), so 18k.
@@ -11950,7 +12078,7 @@ TODO:
             -UMD for everything involved is auto-success.
     -Remove Grimble's Mage Armor.
     -Deal with remaining loot.
-        -Include stuff the followers found, notably that "Chromatic Stabilizer".
+        -Including stuff the followers found, notably that "Chromatic Stabilizer".
 
 
 TODO:

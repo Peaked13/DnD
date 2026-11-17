@@ -12025,7 +12025,7 @@ TODO:
      within Wally's skills.
     -The trail lead us past a seemingly bottomless ravine. . . where, across a rickety bridge, a
      halfling seemed to be speaking with the demons surrounding her, accompanied by a bunch of
-     glowing blue orbs.
+     floating and glowing blue orbs.
         -Her distress was obvious and Paz and Peggy flew out over the ravine to see what they were
          talking about.
         -She appeared to be telling a bored-looking demon, the uniquely large and claw-y one of the
@@ -12061,10 +12061,58 @@ TODO:
          the thing a grievous blow.
         -That freed the golem to join the fray, and it began wailing on the demon.
         -Between Liara and the golem, the demon was soon slain.
-        -With it's demise, the glowing orbs evaporated, freeing the various humanoids contained
-         within, among them Voss!
-        -That left us with a severe problem though: how to get _many_ more people back out of The
-         Abyss than we had planned.
+        -With it's demise, we were free to examine the glowing orbs, each of which proved to contain
+         a tiny, moving humanoid.
+            -One of them very much resembled the description we were given of Voss!
+
+
+TODO:
+    -Level Peggy (Done!):
+        -Done:
+            -HP
+            -Class features, BAB, saves
+            -Feat
+            -Skills
+
+
+11/16/26:
+    -Looking around a bit further, the crew found this little hillock over which the orbs floated
+     also hosted several piles of abandoned demon-possessions.
+        -Paz was particularly excited by some gems strewn about, but there were also a variety of
+         scrolls, a potion of some sort, and a fancy looking purse.
+        -Make that _magic_ purse, given that, when Peggy picked it up, it heard the bag speak.
+            -It was complaining how windy it was here, and saying that this would never happen "in
+             a proper adit."
+            -Peggy got the sense the purse thought it was a minor. . . and trapped somewhere.
+            -Paz went ahead and stuck his head in, reporting no source for the voice inside, just
+             a featureless gray void. . . then stuck his head back in an luxuriated in a captive
+             audience for his rambling.
+            -The group eventually got a sense of what this voice believed to be its predicament: the
+             voice mentioned a cave in and a wizard that offered some kind of transformation to save
+             the voice.
+            -In fact, the purse requested that we take it to another wizard, to untangle all this.
+                -The voice seemed as confused when Peggy offered it Voss if the voice had some way
+                 of getting him out of a glowing orb. Which, fair enough! Magic is confusing!
+    -Eventually, it occurred to the party to get the hells out of The Abyss.
+        -They had some questions about planeshifting home for Elduin, as they certainly didn't have
+         the planeshift capacity for all the folks trapped in orbs. . . unless they didn't quite
+         count as people while so confined.
+        -Elduin was cautiously optimistic, so the small crew gathered up the orbs (and loot),
+         unceremoniously shoving all that in backpacks.
+            -Paz even went so far as to collect some gory trophies, cutting of various interesting
+             pieces of the demons while rambling about how the bits are doubtlessly chock-full of
+             arcane power.
+        -Liana then began the ritual, infused with Selûne-granted power as she was.
+        -The usual array of flashing lights, echo-y chanting, and similar spell displays began. . .
+         but the trip back to Sasserine was somehow interrupted!
+        -The group heard a disembodied voice say something about "Protocol Zero engaged" and the
+         crew suddenly found themselves elsewhere.
+           -(At this point, my computer died, so I only have vague details about what went on
+             while I swapped the PSU.)
+           -There. . . somebody tried to kill the group, only for them to be saved by D'Roc and Maya.
+               -Also D'Roc now has a tentacle arm ending in a claw, as a result of messing with
+                demon shit?
+    -Meanwhile, Fred and Co. worked out that they needed to find some kind of key 
 
 
 TODO:

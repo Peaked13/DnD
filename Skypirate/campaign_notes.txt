@@ -12112,19 +12112,118 @@ TODO:
            -There. . . somebody tried to kill the group, only for them to be saved by D'Roc and Maya.
                -Also D'Roc now has a tentacle arm ending in a claw, as a result of messing with
                 demon shit?
-    -Meanwhile, Fred and Co. worked out that they needed to find some kind of key 
+    -Meanwhile, Fred and Co. worked out that they needed to find some kind of key.
+
+
+TODO:
+    -(Done!) Remove Grimble's Mage Armor.
+
+
+12/14/26:
+    -Back in Cauldron, things were getting a bit grim.
+        -The guards were more heavily armed, resembling soldiers and mercenaries, and much more
+         present than before.
+        -The citizens, meanwhile, were complaining about the new order, and resistance was beginning
+         to stir.
+    -We'd linked up with a resistance group.
+        -They seemed a bit dissatisfied that my grievance with the mayor was "harshing my mellow,"
+         but _did_ enthusiastically agree with my assertion that no reason is necessary; power _begs_
+         to be fought.
+        -Maya turned it about on them, though, demanding they prove that we need _them_.
+            -Their answers were a bit wishy-washy, mostly centered around supplies and the like. . .
+             but I still rather liked them, based on their cause.
+        -We raised the question of what they wanted done with the mayor.
+            -Maya and D'Roc offered overwhelming violence as an option, but our rebels seemed to
+             doubt that would be a long term solution.
+            -Instead, they pushed for building an opposing coalition, to limit the mayor's power or
+             even oust him.
+                -They suggested that the temples might form a suitable power base.
+                    -They mentioned the churches of Pelor and St. Cuthbert were major powers in the
+                     city and also might be sympathetic.
+                    -One of the children was also seized from in front of a temple to Wee Jas. They
+                     might not be the most sympathetic, being aligned with law and power. . . but it
+                     would certainly be possible to build a case that the snatching there was an
+                     insult to them.
+            -We also volunteered that we'd seen evidence that the mayor was collaborating with child-
+             sacrificing nobles hoping to open some kind of horrid gate.
+                -The rebellious rabble was appropriately horrified, and agreed that would certainly
+                 hurt the mayor's popularity. . . if we could somehow convince people of that news
+                 while the streets were locked down by goons.
+                -We discussed the note from the Lord Mayor that had been attached to the beholder
+                 eye and, while it lacked an obvious seal or the like, there was something. . .
+                 strange about the writing on it.
+                    -Maya examined it and suggested that, yes, there was a kind of encoding, in the
+                     script, that _did_ prove the note to be legitimate. . . to those well-versed in
+                     such things, but that's really only certain nobles and scribes in Cauldron.
+                    -Far from a smoking gun, then, and something that would only convinced a certain,
+                     learned audience.
+            -Given our letter there, Maya inquired about nobles who might be inclined to act against
+             the mayor, or who were at least not aligned with them.
+                -The rebels mentioned the Vanderborns. . . to some groans from me.
+            -"What about the city's party scene?" I asked. "With the city changing more or less over
+             night, what's happened there?"
+                -More underground was the reply I got.
+                -Pluses and minuses for my purposes, there. Harder to find, but maybe easier to talk.
+                -In any event, drunk people are a good audience for an emotional appeal.
+            -Hmm. . the glimmer of a Fred-plan began to flicker behind my eyes.
+                -"If parties are underground these days. . . and the sinister portal is _literally_
+                 underground, behind a secret door. . . What if we spread rumors of a party?" I
+                 proposed. "Get a bunch of drunk noble scions to show up and force their way in,
+                 exposing this sordid mess?"
+                -Folks saw the merit in my brilliant plan, so I elaborated the three prongs I saw
+                 to the pitchfork here:
+                    -We should scout out what changed in the day or so since we emerged from the
+                     secret door, since it looked like our intrusion had been noticed, given that
+                     the unconscious guards were gone as we left.
+                    -We of course needed to spread the rumor of the party.
+                    -We could also prepare the temples, cluing them into the dirt being done so that
+                     they hit the ground running if the party exposes it, rather than being
+                     blindsided.
+    -We decided we'd talk with the priests first, starting with the church of Pelor.
+        -It was the most flexibly timed ground work we needed to do, and they the most sympathetic
+         religion.
+        -We were a bit worried about moving around the streets, though. . . especially with the
+         ultra-conspicuous D'Roc.
+            -We ultimately decided to leave him with the rebels until the time for violence was at
+             hand.
+        -As we moved through the streets, Maya paused to stir up a riot amongst some young nobles.
+            -(I was so proud.)
+            -She gave them a speech about how their ancestors seized power with fire and sword, and
+             whose to say they couldn't seize power themselves and get rid of these restrictions!
+            -They began to follow us around with torches. . . which naturally attracted the
+             attention of some guards.
+                -Maya promptly magic-charmed one. . . and began to talk to them about their rather
+                 disappointing wages.
+                -Soon, we had some guards trailing after us too.
+            -So escorted, other guards avoided us, and we made our way to the temple of Pelor.
+        -Once we arrived at the temple, Maya metaphorically pushed me forward, introducing me to
+         the priest.
+            -That went better than one might expect, me and a priest!
+            -It helped that what I wanted was to truthfully warn them about a terrible matter that's
+             exactly their concern. . . and that I was willing to discuss it in a Zone of Truth.
+            -In the end, the temple stood ready to act as trustworthy arbiters if the matter is
+             exposed and brought to a trial, and to act as bailiffs to bring the perpetrators to
+             such a trial.
+                -I also warned them that healing would be necessary.
+                -They seemed to be readying clerics and militia both.
+    -Leaving the temple, Maya then tried to calm her new entourage at least _a bit_, with _some_
+     success, and, stealth more or less abandoned with this crew in tow, we went to collect D'Roc
+     too.
+        -She introduced him to her following as her bodyguard.
 
 
 TODO:
     -Figure out paying for the 36k Gloves of Dexterity.
         -I owe 36k/2 (though some of that will be paid back to me), so 18k.
         -I have a bit more than 6k, so paid that into the pot and recorded a debt for the rest.
-    -Sort out that Schema: https://discord.com/channels/@me/838577998269120522/1470652551543263387
+    -(Done!) Sort out that Schema: https://discord.com/channels/@me/838577998269120522/1470652551543263387
         -Spent the gold, so now just need to look into UMD DCs when Fantasy Grounds is up, and
          maybe spend the trivial XP if Shroud says he needs that.
         -Also maybe transfer it and wand to Fred?
             -UMD for everything involved is auto-success.
-    -Remove Grimble's Mage Armor.
+        -Confirmed it was crafted: https://discord.com/channels/560915739796570113/560915739796570119/1582245995604086787
+        -Yeah, were transferring it to Fred's inventory.
+        -All sorted!
     -Deal with remaining loot.
         -Including stuff the followers found, notably that "Chromatic Stabilizer".
 
